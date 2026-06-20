@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="مركز الشحن الرسمي - شحن ألماس Free Fire و Delta Force بأمان 100%">
+    <title>Garena - مركز الشحن الرسمي | دفع افتراضي</title>
+    <link rel="stylesheet" href="style.css?cb=1234">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23e31e25'/><text x='50' y='65' text-anchor='middle' font-size='50' fill='white'>G</text></svg>">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-right">
+            <svg class="garena-logo-svg" viewBox="0 0 48 48" fill="none" width="38" height="38">
+                <circle cx="24" cy="24" r="22" fill="#e31e25" />
+                <path
+                    d="M18 14c-2 0-5 2-5 8s3 12 11 12c6 0 10-4 10-8h-8v-4h12c0 8-6 16-14 16C14 38 9 30 9 22s5-12 12-12c4 0 8 2 10 5l-4 3c-2-2-4-4-9-4z"
+                    fill="#fff" />
+            </svg>
+            <span class="header-title">Garena</span>
+            <span class="header-divider" style="margin: 0 10px; color: #ddd; font-size: 20px;">|</span>
+            <span class="header-subtitle">مركز الشحن الرسمي</span>
+        </div>
+        <div class="header-left">
+            <div class="country-selector-wrapper" id="countrySelectorWrapper">
+                <div class="country-selector" id="countrySelector" style="direction: rtl;">
+                    <span class="country-flag" id="selectedFlag" style="margin-left: 6px;">🇩🇿</span>
+                    <span id="selectedCountry">الجزائر</span>
+                    <span class="header-divider" style="margin: 0 10px; color: #ddd;">|</span>
+                    <span id="selectedCountryName">العربية</span>
+                    <span style="font-size: 10px; margin-right: 6px;">▼</span>
+                </div>
+                <div class="country-dropdown new-style" id="countryDropdown">
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-content-scroll">
+                        <div class="dropdown-section">
+                            <h4 class="dropdown-section-title">لغة</h4>
+                            <div class="language-grid">
+                                <button class="lang-btn active" data-lang="ar">العربية</button>
+                                <button class="lang-btn" data-lang="fr">FR</button>
+                            </div>
+                        </div>
+                        <div class="dropdown-section">
+                            <h4 class="dropdown-section-title">منطقة</h4>
+                            <div class="region-grid" id="regionGrid">
+                                <!-- Country buttons will go here -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dropdown-footer">
+                        <button class="save-btn" id="saveCountryBtn">حفظ</button>
+                    </div>
+                </div>
+            </div>
+            <div class="user-icon" id="userIcon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Slider -->
+    <section class="banner-section" id="bannerSlider">
+        <div class="slider-wrapper" id="sliderWrapper">
+            <!-- Slide 1 -->
+            <div class="slide" style="background: linear-gradient(135deg, #0a1628 0%, #1a2a4a 40%, #0d1f3c 100%);">
+                <div style="position:absolute;inset:0;overflow:hidden;">
+                    <div
+                        style="position:absolute;top:20%;right:10%;width:min(200px,30vw);height:min(200px,30vw);background:radial-gradient(circle,rgba(227,30,37,0.15),transparent);border-radius:50%;">
+                    </div>
+                    <div
+                        style="position:absolute;bottom:10%;left:20%;width:min(150px,25vw);height:min(150px,25vw);background:radial-gradient(circle,rgba(33,150,243,0.1),transparent);border-radius:50%;">
+                    </div>
+                    <div
+                        style="position:absolute;top:10%;left:30%;width:2px;height:60%;background:linear-gradient(to bottom,transparent,rgba(255,255,255,0.1),transparent);">
+                    </div>
+                    <div
+                        style="position:absolute;top:20%;right:40%;width:2px;height:50%;background:linear-gradient(to bottom,transparent,rgba(255,255,255,0.08),transparent);">
+                    </div>
+                </div>
+                <div class="slide-overlay">
+                    <div class="slide-text">مركز جارينا الرسمي للشحن</div>
+                </div>
+                <div class="garena-badge">
+                    <svg viewBox="0 0 48 48" fill="none">
+                        <circle cx="24" cy="24" r="22" fill="#e31e25" />
+                        <path
+                            d="M18 14c-2 0-5 2-5 8s3 12 11 12c6 0 10-4 10-8h-8v-4h12c0 8-6 16-14 16C14 38 9 30 9 22s5-12 12-12c4 0 8 2 10 5l-4 3c-2-2-4-4-9-4z"
+                            fill="#fff" />
+                    </svg>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide" style="background: linear-gradient(135deg, #1a0a2e 0%, #2d1b4e 40%, #1a0a2e 100%);">
+                <div style="position:absolute;inset:0;overflow:hidden;">
+                    <div
+                        style="position:absolute;top:30%;left:15%;width:min(250px,35vw);height:min(250px,35vw);background:radial-gradient(circle,rgba(156,39,176,0.15),transparent);border-radius:50%;">
+                    </div>
+                </div>
+                <div class="slide-overlay">
+                    <div class="slide-text">عروض حصرية للشحن</div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide" style="background: linear-gradient(135deg, #0a2818 0%, #1b4a2e 40%, #0a2818 100%);">
+                <div style="position:absolute;inset:0;overflow:hidden;">
+                    <div
+                        style="position:absolute;top:20%;right:20%;width:min(200px,30vw);height:min(200px,30vw);background:radial-gradient(circle,rgba(76,175,80,0.15),transparent);border-radius:50%;">
+                    </div>
+                </div>
+                <div class="slide-overlay">
+                    <div class="slide-text">اشحن الآن واحصل على بونص</div>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev" id="prevBtn">❯</button>
+        <button class="slider-btn next" id="nextBtn">❮</button>
+        <div class="slider-dots" id="sliderDots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Gradient Divider -->
+    <div class="gradient-divider">
+        <div class="divider-gold"></div>
+        <div class="divider-grey"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Game Selection -->
+        <section class="game-selection animate-in" id="gameSelection">
+            <h2 class="section-title">اختيار اللعبة</h2>
+            <div class="games-grid">
+                <div class="game-card" data-game="deltaforce" id="gameDeltaForce">
+                    <div class="game-icon-wrapper">
+                        <div style="
+    width:100%;
+    height:100%;
+    background:linear-gradient(135deg,#2d4a2d,#1a3a1a);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+">
+                            <img src="2.png" alt="Game Image" style="
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            display:block;
+        ">
+                        </div>
+
+                        <div class="garena-stamp">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="11" fill="#e31e25" />
+                                <path
+                                    d="M9 7c-1 0-2.5 1-2.5 4s1.5 6 5.5 6c3 0 5-2 5-4h-4v-2h6c0 4-3 8-7 8-5 0-7.5-4-7.5-8s2.5-6 6-6c2 0 4 1 5 2.5l-2 1.5c-1-1-2-2-4.5-2z"
+                                    fill="#fff" />
+                            </svg>
+                        </div>
+                    </div>
+                    <span class="game-name">Delta Force</span>
+                </div>
+                <div class="game-card active" data-game="freefire" id="gameFreeFire">
+                    <div class="game-icon-wrapper">
+                        <div
+                            style="width:100%;height:100%;background:linear-gradient(135deg,#1565c0,#0d47a1);display:flex;align-items:center;justify-content:center;position:relative;">
+                            <div style="
+    width:100%;
+    height:100%;
+    background:#1a3a1a;
+    overflow:hidden;
+">
+                                <img src="1.png" alt="Game Image" style="
+            width:100%;
+            height:100%;
+            object-fit:cover;
+        ">
+                            </div>
+                        </div>
+                        <span class="hot-badge">HOT</span>
+                        <span class="active-check">✓</span>
+                        <div class="garena-stamp">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="11" fill="#e31e25" />
+                                <path
+                                    d="M9 7c-1 0-2.5 1-2.5 4s1.5 6 5.5 6c3 0 5-2 5-4h-4v-2h6c0 4-3 8-7 8-5 0-7.5-4-7.5-8s2.5-6 6-6c2 0 4 1 5 2.5l-2 1.5c-1-1-2-2-4.5-2z"
+                                    fill="#fff" />
+                            </svg>
+                        </div>
+                    </div>
+                    <span class="game-name" style="color:#e31e25;font-weight:700;">Free Fire</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game Banner -->
+        <div class="game-banner animate-in animate-delay-1" id="gameBanner">
+            <div
+                style="width:100%;height:100%;background:linear-gradient(135deg,#1a237e,#283593,#3949ab);position:relative;overflow:hidden;">
+                <!-- Characters silhouettes -->
+                <div
+                    style="position:absolute;bottom:0;left:10%;width:min(120px,15vw);height:70%;background:linear-gradient(to top,rgba(255,255,255,0.15),transparent);border-radius:50% 50% 0 0;">
+                </div>
+                <div
+                    style="position:absolute;bottom:0;left:25%;width:min(100px,13vw);height:60%;background:linear-gradient(to top,rgba(255,255,255,0.1),transparent);border-radius:50% 50% 0 0;">
+                </div>
+                <div
+                    style="position:absolute;bottom:0;left:40%;width:min(110px,14vw);height:75%;background:linear-gradient(to top,rgba(255,255,255,0.12),transparent);border-radius:50% 50% 0 0;">
+                </div>
+                <div
+                    style="position:absolute;bottom:0;left:55%;width:min(90px,12vw);height:55%;background:linear-gradient(to top,rgba(255,255,255,0.08),transparent);border-radius:50% 50% 0 0;">
+                </div>
+                <!-- Decorative elements -->
+                <div
+                    style="position:absolute;top:10%;left:10%;width:min(80px,12vw);height:min(80px,12vw);border:2px solid rgba(255,255,255,0.1);border-radius:50%;">
+                </div>
+                <div
+                    style="position:absolute;bottom:15%;right:20%;width:min(60px,10vw);height:min(60px,10vw);border:1px solid rgba(255,255,255,0.08);border-radius:50%;">
+                </div>
+            </div>
+            <div class="banner-overlay">
+                <h2 class="banner-game-title" id="bannerGameTitle">Free Fire</h2>
+                <div class="banner-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    </svg>
+                    <span>100% الدفع الآمن</span>
+                </div>
+            </div>
+            <div class="banner-game-icon">
+                <div
+                    style="width:100%;height:100%;background:linear-gradient(135deg,#1565c0,#0d47a1);display:flex;align-items:center;justify-content:center;">
+                    <svg width="35" height="35" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" fill="#ff6f00" />
+                        <path d="M8 8l4-2 4 2v4l-4 6-4-6V8z" fill="#fff" />
+                    </svg>
+                </div>
+                <span class="hot-badge" style="top:-4px;left:-4px;font-size:8px;padding:1px 6px;">HOT</span>
+            </div>
+        </div>
+
+        <!-- Step 1: Login / Account -->
+        <section class="login-section animate-in animate-delay-2" id="loginSection">
+            <div class="step-header"
+                style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 16px;">
+                <div class="logout-link-wrapper" id="logoutWrapper" style="display: none;">
+                    <a href="javascript:void(0)" class="logout-link" onclick="handleLogout()">
+                        تسجيل الخروج <span style="font-size: 16px;">⇄</span>
+                    </a>
+                </div>
+                <div class="step-title-wrapper" style="display: flex; align-items: center; gap: 10px;">
+                    <span class="step-number">1</span>
+                    <h3 class="step-title" id="loginStepTitle">تسجيل الدخول</h3>
+
+                </div>
+            </div>
+
+            <!-- Login Form Card (Visible when logged out) -->
+            <div class="login-card" id="loginFormCard">
+                <div class="id-label">
+                    <span>معرّف اللاعب</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                        <line x1="12" y1="17" x2="12.01" y2="17" />
+                    </svg>
+                </div>
+                <div class="login-input-group">
+                    <input type="text" class="login-input" id="playerIdInput" placeholder="يرجى إدخال معرف اللاعب هنا">
+                    <button class="login-btn" id="loginBtn" onclick="handleLogin()">تسجيل الدخول</button>
+                </div>
+                <div class="social-login">
+                    <span class="social-text">أو سجل دخولك بحساب اللعبة الخاص بك</span>
+                    <div class="social-icons">
+                        <button class="social-btn facebook" id="btnFacebook" title="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </button>
+                        <button class="social-btn google" id="btnGoogle" title="Google">
+                            <svg width="18" height="18" viewBox="0 0 24 24">
+                                <path
+                                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"
+                                    fill="#4285F4" />
+                                <path
+                                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                                    fill="#34A853" />
+                                <path
+                                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                                    fill="#FBBC05" />
+                                <path
+                                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                                    fill="#EA4335" />
+                            </svg>
+                        </button>
+                        <button class="social-btn twitter" id="btnTwitter" title="X">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </button>
+                        <button class="social-btn vk" id="btnVK" title="VK">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4.03 8.57 4.03 8.096c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.644v3.49c0 .373.17.508.271.508.22 0 .407-.135.813-.542 1.253-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.644-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.745-.576.745z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logged In Account Info Card (Visible when logged in) -->
+            <div class="account-card" id="loggedInCard" style="display: none;">
+                <div class="account-info-container">
+                    <div class="account-avatar-wrapper">
+                        <img src="1.png" alt="Avatar" class="account-avatar" id="accountAvatarDisplay">
+                        <div class="account-avatar-badge">
+                            <svg viewBox="0 0 24 24" fill="none" width="100%" height="100%">
+                                <circle cx="12" cy="12" r="11" fill="#e31e25" />
+                                <path
+                                    d="M9 7c-1 0-2.5 1-2.5 4s1.5 6 5.5 6c3 0 5-2 5-4h-4v-2h6c0 4-3 8-7 8-5 0-7.5-4-7.5-8s2.5-6 6-6c2 0 4 1 5 2.5l-2 1.5c-1-1-2-2-4.5-2z"
+                                    fill="#fff" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="account-text-details">
+                        <div class="account-username-row">
+                            <span class="account-username-label">اسم المستخدم:</span>
+                            <span class="account-username-val" id="accountUsernameDisplay">Xvan†Aura@</span>
+                        </div>
+                        <div class="account-id-row">
+                            <span class="account-id-label">معرّف اللاعب:</span>
+                            <span class="account-id-val" id="accountIdDisplay">1667145969</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 2: Recharge Amount -->
+        <section class="recharge-section animate-in animate-delay-3" id="rechargeSection">
+            <div class="step-header">
+                <span class="step-number">2</span>
+                <h3 class="step-title">كمية الشحن</h3>
+            </div>
+            <div class="tab-group">
+                <button class="tab-btn active" id="tabBuy" onclick="switchTab('buy')">شراء</button>
+                <button class="tab-btn" id="tabRefund" onclick="switchTab('refund')">استرداد</button>
+            </div>
+
+            <!-- Buy Tab -->
+            <div id="buyTab">
+                <div class="diamonds-grid" id="diamondsGrid">
+                    <div class="diamond-card selected" data-amount="100" data-price="360" data-bonus="10"
+                        onclick="selectDiamond(this)">
+                        <svg class="diamond-icon" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 9l10 13L22 9 12 2z" fill="#4fc3f7" />
+                            <path d="M12 2L2 9h20L12 2z" fill="#81d4fa" />
+                            <path d="M12 22L2 9h20L12 22z" fill="#29b6f6" />
+                        </svg>
+                        <span class="amount">100</span>
+                    </div>
+                    <div class="diamond-card" data-amount="210" data-price="720" data-bonus="21"
+                        onclick="selectDiamond(this)">
+                        <svg class="diamond-icon" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 9l10 13L22 9 12 2z" fill="#4fc3f7" />
+                            <path d="M12 2L2 9h20L12 2z" fill="#81d4fa" />
+                            <path d="M12 22L2 9h20L12 22z" fill="#29b6f6" />
+                        </svg>
+                        <span class="amount">210</span>
+                    </div>
+                    <div class="diamond-card" data-amount="310" data-price="1080" data-bonus="31"
+                        onclick="selectDiamond(this)">
+                        <svg class="diamond-icon" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 9l10 13L22 9 12 2z" fill="#4fc3f7" />
+                            <path d="M12 2L2 9h20L12 2z" fill="#81d4fa" />
+                            <path d="M12 22L2 9h20L12 22z" fill="#29b6f6" />
+                        </svg>
+                        <span class="amount">310</span>
+                    </div>
+                    <div class="diamond-card" data-amount="520" data-price="1800" data-bonus="52"
+                        onclick="selectDiamond(this)">
+                        <svg class="diamond-icon" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 9l10 13L22 9 12 2z" fill="#4fc3f7" />
+                            <path d="M12 2L2 9h20L12 2z" fill="#81d4fa" />
+                            <path d="M12 22L2 9h20L12 22z" fill="#29b6f6" />
+                        </svg>
+                        <span class="amount">520</span>
+                    </div>
+                    <div class="diamond-card" data-amount="1060" data-price="3600" data-bonus="106"
+                        onclick="selectDiamond(this)">
+                        <svg class="diamond-icon" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 9l10 13L22 9 12 2z" fill="#4fc3f7" />
+                            <path d="M12 2L2 9h20L12 2z" fill="#81d4fa" />
+                            <path d="M12 22L2 9h20L12 22z" fill="#29b6f6" />
+                        </svg>
+                        <span class="amount">1,060</span>
+                    </div>
+                    <div class="diamond-card" data-amount="2180" data-price="7200" data-bonus="218"
+                        onclick="selectDiamond(this)">
+                        <svg class="diamond-icon" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 9l10 13L22 9 12 2z" fill="#4fc3f7" />
+                            <path d="M12 2L2 9h20L12 2z" fill="#81d4fa" />
+                            <path d="M12 22L2 9h20L12 22z" fill="#29b6f6" />
+                        </svg>
+                        <span class="amount">2,180</span>
+                    </div>
+                    <div class="diamond-card large" data-amount="5600" data-price="18000" data-bonus="560"
+                        onclick="selectDiamond(this)">
+                        <svg class="diamond-icon" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 9l10 13L22 9 12 2z" fill="#4fc3f7" />
+                            <path d="M12 2L2 9h20L12 2z" fill="#81d4fa" />
+                            <path d="M12 22L2 9h20L12 22z" fill="#29b6f6" />
+                        </svg>
+                        <span class="amount">5,600</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Refund Tab (hidden) -->
+            <div id="refundTab" style="display:none;">
+                <div
+                    style="background:#fff;border-radius:12px;padding:40px;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="1.5"
+                        style="margin-bottom:16px;">
+                        <path d="M3 10h18M3 14h18M9 18l3-3 3 3M9 6l3 3 3-3" />
+                    </svg>
+                    <p style="color:#999;font-size:15px;">لا توجد عناصر للاسترداد حالياً</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section class="special-offers animate-in animate-delay-4" id="specialOffers">
+            <div class="offers-divider">
+                <span>العروض الخاصة</span>
+                <hr>
+            </div>
+            <div class="offers-grid">
+                <div class="offer-card" id="offerWeekly" onclick="selectOffer(this, 'weekly')">
+                    <img src="3.png" alt="العضوية الأسبوعية" class="offer-image">
+                    <div class="offer-name">
+                        <span>العضوية الأسبوعية</span>
+                        <span class="info-icon">!</span>
+                    </div>
+                </div>
+                <div class="offer-card" id="offerMonthly" onclick="selectOffer(this, 'monthly')">
+                    <img src="4.png" alt="العضوية الشهرية" class="offer-image">
+                    <div class="offer-name">
+                        <span>العضوية الشهرية</span>
+                        <span class="info-icon">!</span>
+                    </div>
+                </div>
+                <div class="offer-card" id="offerBooyah" onclick="selectOffer(this, 'booyah')">
+                    <img src="5.png" alt="تصريح بوياه" class="offer-image">
+                    <div class="offer-name">
+                        <span>تصريح بوياه</span>
+                        <span class="info-icon">!</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 3: Payment Methods -->
+        <section class="payment-section" id="paymentSection">
+            <div class="step-header">
+                <span class="step-number">3</span>
+                <h3 class="step-title">طرق الدفع</h3>
+            </div>
+            <div class="payment-info" id="paymentInfo">
+                <p>فقّل أولاً رصيد الألعاب عبر #707* أو من خلال تطبيق جازي ضمن قسم المنتجات الرقمية. بعد تفعيل الرصيد،
+                    ارجع إلى موقع Shop2Game واختر Djezzy كطريقة للدفع لإتمام عملية الشراء، ثم أدخل رقم هاتفك واتبع
+                    التعليمات في رسالة SMS قصيرة تصلك على رقمك. سيتم خصم قيمة الشراء من رصيدك</p>
+                <svg class="checkbox-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#999"
+                    stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <polyline points="9 11 12 14 22 4" />
+                </svg>
+            </div>
+            <div class="payment-cards-grid" id="paymentCardsGrid">
+                <!-- Payment cards will be rendered dynamically by JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Links -->
+    <div class="footer-links">
+        <span>© Garena Online. الحقوق كاملة.</span>
+        <nav class="footer-nav">
+            <a href="#" id="linkFaq">FAQ</a>
+            <a href="#" id="linkHelp">مركز المساعدة</a>
+            <a href="#" id="linkTerms">الشروط والأحكام</a>
+            <a href="#" id="linkPrivacy">سياسة الخصوصية</a>
+        </nav>
+    </div>
+
+    <!-- Sticky Footer -->
+    <div class="sticky-footer" id="stickyFooter">
+        <button class="buy-btn" id="buyNowBtn" onclick="handleBuy()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            <span>شراء الآن</span>
+        </button>
+        <div class="footer-characters-area">
+            <!-- Character silhouettes decoration -->
+            <div class="char-silhouette char-1"></div>
+            <div class="char-silhouette char-2"></div>
+            <div class="char-silhouette char-3"></div>
+        </div>
+        <div class="footer-info">
+            <div class="footer-diamonds">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L2 9l10 13L22 9 12 2z" fill="#4fc3f7" />
+                    <path d="M12 2L2 9h20L12 2z" fill="#81d4fa" />
+                </svg>
+                <span id="footerDiamondCount">100 + 10</span>
+                <span style="font-size:12px;color:#999;">⬆</span>
+            </div>
+            <div class="footer-total" id="footerTotal">المجموع: DZD 360</div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal success-modal">
+            <!-- Modal Header -->
+            <div class="modal-success-header">
+                <div class="garena-circle-logo">G</div>
+                <div class="modal-header-title">تأكيد الطلب</div>
+            </div>
+
+            <!-- Success Status Header -->
+            <div class="success-status-container">
+                <div class="success-checkmark-circle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </div>
+                <h2 class="success-title">تم الشحن بنجاح!</h2>
+                <p class="success-subtitle">اكتملت عملية الشحن بنجاح تام</p>
+            </div>
+
+            <!-- Game & Diamond Info Card -->
+            <div class="success-card game-info-card">
+                <div class="modal-game-row">
+                    <span class="modal-game-name" id="modalGameName">Free Fire</span>
+                    <div class="modal-game-icon-wrapper">
+                        <img src="1.png" alt="Game Logo" class="modal-game-icon" id="modalGameIcon">
+                    </div>
+                </div>
+                
+                <hr class="card-divider">
+                
+                <div class="modal-diamond-row">
+                    <div class="modal-bonus-badge" id="modalBonusBadge">+53 مجاناً</div>
+                    <div class="modal-diamonds-left">
+                        <span class="modal-diamond-label" id="modalDiamondLabel">ماسة</span>
+                        <span class="modal-diamond-count" id="modalDiamondCount">583</span>
+                        <svg class="modal-diamond-svg" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 9l10 13L22 9 12 2z" fill="#00e5ff" />
+                            <path d="M12 2L2 9h20L12 2z" fill="#33f0ff" />
+                            <path d="M12 22L2 9h20L12 22z" fill="#00b0ff" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transaction Details Card -->
+            <div class="success-card details-card">
+                <h3 class="details-card-title">تفاصيل العملية</h3>
+                <div class="success-row">
+                    <span class="success-val red-text" id="modalTxId">-</span>
+                    <span class="success-label">رقم العملية</span>
+                </div>
+                <div class="success-row">
+                    <span class="success-val green-text" id="modalStatus">ناجحة ✓</span>
+                    <span class="success-label">الحالة</span>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="success-actions">
+                <button class="btn-primary-success" onclick="closeModal('successModal')">
+                    العودة للرئيسية
+                    <svg viewBox="0 0 24 24" class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                        <polyline points="9 22 9 12 15 12 15 22" />
+                    </svg>
+                </button>
+                <button class="btn-secondary-success" onclick="handleRechargeAgain()">
+                    شحن مجدداً
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Required Modal -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('loginModal')">✕</button>
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#e31e25" stroke-width="2"
+                style="margin:0 auto 16px;display:block;">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="8" x2="12" y2="12" />
+                <line x1="12" y1="16" x2="12.01" y2="16" />
+            </svg>
+            <h2>يرجى تسجيل الدخول</h2>
+            <p>يجب إدخال معرف اللاعب أولاً للمتابعة مع عملية الشراء</p>
+            <button class="modal-btn"
+                onclick="closeModal('loginModal'); document.getElementById('playerIdInput').focus();">إدخال
+                المعرف</button>
+        </div>
+    </div>
+
+    <script src="script.js?cb=1234"></script>
+</body>
+
+</html>
